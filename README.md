@@ -94,6 +94,7 @@ zoom-clone/
   |- middleware.ts
   |- netlify.toml
   |- next.config.mjs
+  |- package-lock.json
   |- package.json
   |- postcss.config.mjs
   |- tsconfig.json
@@ -222,6 +223,7 @@ Useful resources and dependencies that are used in Yoom.
 - [@types/react-dom](https://www.npmjs.com/package/@types/react-dom): ^19
 - [class-variance-authority](https://www.npmjs.com/package/class-variance-authority): ^0.7.1
 - [clsx](https://www.npmjs.com/package/clsx): ^2.1.1
+- [date-fns](https://www.npmjs.com/package/date-fns): ^4.4.0
 - [eslint](https://www.npmjs.com/package/eslint): ^10.8.0
 - [eslint-config-next](https://www.npmjs.com/package/eslint-config-next): 16.2.9
 - [eslint-plugin-unused-imports](https://www.npmjs.com/package/eslint-plugin-unused-imports): ^4.4.1
