@@ -9,9 +9,9 @@
     "lint": "next lint"
   },
   "author": {
-    "name": "Sanidhya Kumar Verma",
-    "email": "sanidhya.verma12345@gmail.com",
-    "url": "https://github.com/sanidhyy"
+    "name": "Ansh Jain",
+    "email": "jainansh8877@gmail.com",
+    "url": "https://github.com/anshjaiinn"
   },
   "description": "Modern Next.js powered Video calling app",
   "keywords": [
@@ -52,23 +52,14 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sanidhyy/zoom-clone.git"
+    "url": "https://github.com/anshjaiinn/zoom-clone.git"
   },
-  "homepage": "https://github.com/sanidhyy/zoom-clone#readme",
+  "homepage": "https://github.com/anshjaiinn/zoom-clone#readme",
   "bugs": {
-    "url": "https://github.com/sanidhyy/zoom-clone/issues",
-    "email": "sanidhya.verma12345@gmail.com"
+    "url": "https://github.com/anshjaiinn/zoom-clone/issues",
+    "email": "jainansh8877@gmail.com"
   },
-  "funding": [
-    {
-      "type": "patreon",
-      "url": "https://www.patreon.com/sanidhy"
-    },
-    {
-      "type": "Buy me a coffee",
-      "url": "https://www.buymeacoffee.com/sanidhy"
-    }
-  ],
+
   "dependencies": {
     "@clerk/nextjs": "^5.7.5",
     "@radix-ui/react-dialog": "^1.1.15",
@@ -79,6 +70,7 @@
     "@stream-io/video-react-sdk": "^1.39.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "date-fns": "^4.4.0",
     "lucide-react": "^1.22.0",
     "next": "15.5.21",
     "react": "^19",
@@ -88,11 +80,11 @@
     "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.4",
     "@types/node": "^25",
     "@types/react": "^19",
     "@types/react-datepicker": "^7.0.0",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4.2.4",
     "eslint": "^10.8.0",
     "eslint-config-next": "16.2.9",
     "eslint-plugin-unused-imports": "^4.4.1",
